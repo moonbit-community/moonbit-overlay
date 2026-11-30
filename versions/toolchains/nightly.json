@@ -1,6 +1,6 @@
 {
-  "version": "nightly-2026-11-29",
-  "coreHash": "sha256-FGp54auh0dK+Xe75HIAKxcFUHoz83xgrPs7wUffszso=",
-  "linux-x86_64-toolchainsHash": "sha256-gZH09lMsBjlEhuGofxBvADo8F2qa4htNxFGvYEHo5kE=",
-  "darwin-aarch64-toolchainsHash": "sha256-bHN0mpzYGy+AySDXtppj0NMHkTpfOBwup0Y3JmkHT84="
+  "version": "nightly-2026-11-30",
+  "coreHash": "sha256-1KHQSgG6Owqb54jv5+i2th51Hw97T/gH2BfqTaUzTRA=",
+  "linux-x86_64-toolchainsHash": "sha256-jwmRvjzEkkA/+/41VgREGnS3uSCxlz2LlcXH14wVIIQ=",
+  "darwin-aarch64-toolchainsHash": "sha256-/2Vhms9CFPkOgCumWtvbblXtDpAIKQ+yXC/nG6wKoKA="
 }
