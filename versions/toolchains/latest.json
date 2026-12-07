@@ -1,8 +1,8 @@
 {
-  "version": "v1.0.0-rc1+3c0520448+ccd306a",
-  "coreHash": "sha256-o/fYLxGV4orZqte5uLTLykkMv4FGswajduo766QXN1E=",
-  "linux-x86_64-toolchainsHash": "sha256-ETUnqQN/4S5GPmrB52mBFr9wNzAkMJYyjkrH4ndDB8A=",
-  "darwin-aarch64-toolchainsHash": "sha256-wNlu+6iLpA9ZwOCPuX3UqKROCcF1kVNoF66khzNROUo=",
+  "version": "v1.0.0-rc2+ca74ebe6d+454d7df",
+  "coreHash": "sha256-NFEqxLooR7TDckJN0Gi6+CqGKnwQO+2sJZ9bl3z/i2Q=",
+  "linux-x86_64-toolchainsHash": "sha256-v8cLaAbMP0vuihXvXq1LdPFSmCgBFozuZj3kzHfS1Mo=",
+  "darwin-aarch64-toolchainsHash": "sha256-L3wqVe/ATWmawJQhQ3YVrO2FvdQEVhaJy39GXVl84LU=",
   "moonRev": "c9ac7ee",
   "moonHash": "sha256-AcadNERJZE/nLliRM9GssMk9sOIX2BznGNeHgwJiMlg="
 }
