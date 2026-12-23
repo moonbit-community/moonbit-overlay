@@ -1,0 +1,8 @@
+{
+  "version": "v1.0.0-rc3+59b6157b9+6ec65ea",
+  "coreHash": "sha256-KbXesj0N7uF9+sWfcaaOdN9B1cb8OpSoAppQQEyIxeg=",
+  "linux-x86_64-toolchainsHash": "sha256-V42ubfp6u10qPnxQckV9rqz+sK4CViOph6V21DzBDnQ=",
+  "darwin-aarch64-toolchainsHash": "sha256-qc1UasayWA64Sol9R+R5YIlSFni5/1LCofdTYZI4vNo=",
+  "moonRev": "c9ac7ee",
+  "moonHash": "sha256-AcadNERJZE/nLliRM9GssMk9sOIX2BznGNeHgwJiMlg="
+}
