@@ -1,0 +1,6 @@
+{
+  "version": "nightly-2027-01-01",
+  "coreHash": "sha256-NwOs4mX054eQNgY86OlPTZsbwg7MwaJ0xSE5QrmeHrk=",
+  "linux-x86_64-toolchainsHash": "sha256-Na7WpMuLGiusSQaQnfCy5RJwwJm6+NAcwj3O/ZlOkP8=",
+  "darwin-aarch64-toolchainsHash": "sha256-Hnl2Pguuyi/OnAdqdtddGHPJdZJx/sTYChhM4pAO5oY="
+}
